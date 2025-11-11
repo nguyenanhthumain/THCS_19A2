@@ -1,0 +1,8 @@
+So_tien_goc =float(input("Số tiền gửi :")) 
+Tien_lai_hang_nam = float(input("số tiền lãi:"))
+Lai_1thang = So_tien_goc * 1/12 * Tien_lai_hang_nam
+Lai_2quy = So_tien_goc * 1/2 * Tien_lai_hang_nam
+Lai_3nam = So_tien_goc * 3 * Tien_lai_hang_nam
+print("Số tiền lãi sau 1 tháng gửi là :",Lai_1thang)
+print("số tiền lãi sau 2 quý gửi là :",Lai_2quy)
+print("số tiền lãi sau 3 năm là:",Lai_3nam)

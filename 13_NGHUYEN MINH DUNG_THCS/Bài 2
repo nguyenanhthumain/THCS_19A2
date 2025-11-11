@@ -1,0 +1,6 @@
+So_keo = int(input("Tổng số kẹo là:"))
+So_hoc_sinh = int(input("tổng số học sinh :"))
+So_keo_nhan_duoc = So_keo//So_hoc_sinh
+So_keo_thua = So_keo % So_hoc_sinh
+print("Mỗi học sinh nhận được:",So_keo_nhan_duoc ,"kẹo")
+print("Số kẹo thừa là:",So_keo_thua,"kẹo")

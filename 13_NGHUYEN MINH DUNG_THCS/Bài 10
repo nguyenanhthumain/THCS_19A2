@@ -1,0 +1,4 @@
+luong_cb = float(input("Lương:"))
+Ngay_cong = float(input("số ngày công:"))
+luong_thuc_nhan = (luong_cb/22) * Ngay_cong *(1+0.10 *(Ngay_cong>22)-0.05*(Ngay_cong<22))
+print("lương nhận được là:", round(luong_thuc_nhan,2))

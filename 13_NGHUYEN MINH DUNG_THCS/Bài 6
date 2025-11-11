@@ -1,0 +1,3 @@
+nam = int(input("Năm :"))
+Nam_nhuan = (nam % 400 == 0) or (nam % 4 == 0 and not nam % 100 == 0)
+print(nam, "là năm nhuận" if Nam_nhuan else "không phải là năm nhuận")

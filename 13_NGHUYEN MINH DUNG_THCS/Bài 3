@@ -1,0 +1,4 @@
+Do_dai_canh_day = float(input("Độ dài đáy là:"))
+Chieu_cao = float(input("Chiều cao là :"))
+Dien_tich_tam_giac= 1/2 * Chieu_cao * Do_dai_canh_day
+print("diện tích của tam giác là :",Dien_tich_tam_giac)

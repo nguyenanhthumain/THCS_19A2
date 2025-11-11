@@ -1,0 +1,4 @@
+ten_truy_cap = input("Tên đăng nhập :")
+mat_khau = input("Mật khẩu :")
+quyen_truy_cap = (ten_truy_cap== "admin") and not (mat_khau == "password123")
+print("Được phép truy cập"if quyen_truy_cap else "Không được phép truy cập")

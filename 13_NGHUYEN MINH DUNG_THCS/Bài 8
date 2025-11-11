@@ -1,0 +1,4 @@
+Can_nang=float(input("số cân nặng(kg):"))
+Chieu_cao=float(input("cao(mét):"))
+BMI = Can_nang / (Chieu_cao*Chieu_cao)
+print("chỉ số BMI là:",round(BMI,2))

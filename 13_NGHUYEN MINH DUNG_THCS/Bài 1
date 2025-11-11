@@ -1,0 +1,6 @@
+Gia_San_Pham = float(input("Nhập giá sản phẩm :"))
+So_luong = int(input("Số lượng mua :"))
+Tong_chi_phi = Gia_San_Pham * So_luong
+Thue_VAT = Tong_chi_phi * 0.10
+Tong_thanh_toan = Tong_chi_phi + Thue_VAT
+print("Tổng tiền phải trả (Bao gồm cả thuế VAT):", round(Tong_thanh_toan,2))
