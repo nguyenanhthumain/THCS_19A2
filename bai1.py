@@ -1,4 +1,4 @@
-# Nhập giá sản phẩm và số lượng mua từ bàn phím
++ # Nhập giá sản phẩm và số lượng mua từ bàn phím
 gia_san_pham=float(input("Nhap gia san pham :"))
 so_luong=int(input("Nhap so luong mua :"))
 # Tổng chi phí và thuế VAT 10%
