@@ -1,0 +1,12 @@
+tien_gui = float(input("Nhập số tiền gửi ban đầu (VNĐ): "))
+lai_suat_nam = float(input("Nhập lãi suất hàng năm (%): "))
+r = lai_suat_nam / 100
+t_1_thang = 1 / 12        # 1 tháng = 1/12 năm
+t_2_quy = 6 / 12          # 2 quý = 6 tháng = 0.5 năm
+t_3_nam = 3               # 3 năm
+lai_1_thang = tien_gui * r * t_1_thang
+lai_2_quy = tien_gui * r * t_2_quy
+lai_3_nam = tien_gui * r * t_3_nam
+print(f"Lãi sau 1 tháng: {lai_1_thang:.2f} VND")
+print(f"Lãi sau 2 quý (6 tháng): {lai_2_quy:.2f} VND")
+print(f"Lãi sau 3 năm: {lai_3_nam:.2f} VND")
