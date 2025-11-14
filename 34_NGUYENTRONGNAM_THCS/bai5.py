@@ -1,0 +1,5 @@
+tiengoc = int(input("So Tien goc:"))
+laisuat = int(input("So Lai suat:"))
+thoigian = int(input("So Thoi gian gui:"))
+tienlaidon = tiengoc * (1 + thoigian * laisuat)
+print("tien lai suat hang nam la:", tienlaidon)
