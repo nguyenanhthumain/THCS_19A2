@@ -1,0 +1,18 @@
+#BAI 9 - CHUONG 7
+# Nhập số kWh điện tiêu thụ trong tháng từ bàn phím
+# Tính tiền điện phải trả theo bảng giá:
+# - 0-100 kWh: 1,678 VND/kWh
+# - 101-200 kWh: 1,734 VND/kWh
+# - 201-300 kWh: 2,014 VND/kWh
+
+# Nhập dữ liệu
+kwh = int(input("Nhập số kWh điện tiêu thụ trong tháng: "))
+# Tính toán
+if kwh <= 100:
+    cost_per_kwh = 1678 # VND/kWh
+elif kwh <= 200:
+    cost_per_kwh = 1734 # VND/kWh
+elif kwh <= 300:
+    cost_per_kwh = 2014 # VND/kWh
+# in kết quả
+print(f"Số tiền điện phải trả: {kwh * cost_per_kwh} VND")

@@ -1,0 +1,13 @@
+# BAI 3 - CHUONG 7
+# Nhập độ dài các cạnh đáy và chiều cao của tam giác.
+# Tính diện tích tam giác và in ra kết quả.
+
+# Nhập dữ liệu
+base = float(input("Nhập độ dài cạnh đáy (cm): "))
+height = float(input("Nhập chiều cao (cm): "))
+
+# Tính diện tích tam giác
+area = 0.5 * base * height
+
+# In kết quả
+print(f"Diện tích tam giác là: {area:.2f} cm²")

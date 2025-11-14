@@ -1,0 +1,16 @@
+# BAI 2 - CHUONG 7
+# Nhập tổng số kẹo và số học sinh từ bàn phím.
+# Tính số kẹo mỗi học sinh nhận được và số kẹo còn thừa
+# (biết số kẹo được chia đều cho các học sinh).
+
+# Nhập dữ liệu
+total_candies = int(input("Nhập tổng số kẹo: "))
+students = int(input("Nhập số học sinh: "))
+
+# Tính toán
+candies_per_student = total_candies // students   # Số kẹo mỗi học sinh nhận
+remaining_candies = total_candies % students      # Số kẹo còn thừa
+
+# In kết quả
+print(f"Mỗi học sinh nhận được: {candies_per_student} viên kẹo")
+print(f"Số kẹo còn thừa: {remaining_candies} viên")

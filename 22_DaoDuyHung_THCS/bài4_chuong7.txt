@@ -1,0 +1,16 @@
+# BAI 4 - CHUONG 7
+# Nhập một số tiền bằng VND từ bàn phím.
+# Chuyển đổi số tiền đó sang USD (1 USD = 24,500 VND)
+# và in kết quả làm tròn đến 2 chữ số thập phân.
+
+# Nhập dữ liệu
+vnd = float(input("Nhập số tiền (VND): "))
+
+# Hằng số tỉ giá
+exchange_rate = 24500  # 1 USD = 24,500 VND
+
+# Tính toán
+usd = vnd / exchange_rate
+
+# In kết quả
+print(f"Số tiền tương đương: {usd:.2f} USD")

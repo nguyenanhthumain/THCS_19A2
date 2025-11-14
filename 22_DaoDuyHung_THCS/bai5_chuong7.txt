@@ -1,0 +1,16 @@
+# BAI 5 - CHUONG 7
+# Nhập số tiền gốc, lãi suất (%/năm) và số năm gửi.
+# Tính tiền lãi đơn và tổng số tiền nhận được sau thời gian gửi.
+
+# Nhập dữ liệu
+principal = float(input("Nhập số tiền gốc (VND): "))
+rate = float(input("Nhập lãi suất (%/năm): "))
+years = float(input("Nhập số năm gửi: "))
+
+# Tính toán
+interest = principal * rate * years / 100     # Lãi đơn
+total_amount = principal + interest            # Tổng tiền nhận được
+
+# In kết quả
+print(f"Tiền lãi sau {years} năm: {interest:.2f} VND")
+print(f"Tổng số tiền nhận được: {total_amount:.2f} VND")
