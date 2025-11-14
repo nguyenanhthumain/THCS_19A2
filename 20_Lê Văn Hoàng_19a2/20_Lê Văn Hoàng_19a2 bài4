@@ -1,0 +1,4 @@
+vnd = float(input("Nhập số tiền (VND): "))
+ty_gia = 24500
+usd = vnd / ty_gia
+print(f"Số tiền tương đương: {usd:.2f} USD")

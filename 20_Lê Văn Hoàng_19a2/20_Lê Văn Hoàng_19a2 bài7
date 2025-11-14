@@ -1,0 +1,6 @@
+username = input("Nhập tên đăng nhập: ")
+password = input("Nhập mật khẩu: ")
+if username == "admin" and password != "password123":
+    print("Truy cập được — Quyền admin được cấp.")
+else:
+    print("Truy cập bị từ chối.")

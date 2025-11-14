@@ -1,0 +1,12 @@
+i = int(input("Nhập số kWh điện đã tiêu thụ: "))
+if i <= 100:
+    tien = i * 1678
+elif i <= 200:
+    tien = 100 * 1678 + (i - 100) * 1734
+elif i <= 300:
+    tien = 100 * 1678 + 100 * 1734 + (i - 200) * 2014
+else:
+    # Nếu muốn tính thêm bậc cao hơn, bạn có thể bổ sung.
+    tien = 100 * 1678 + 100 * 1734 + 100 * 2014 + (i - 300) * 2536  # ví dụ
+
+print("Tổng tiền điện phải trả:", tien, "VNĐ")

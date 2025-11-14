@@ -1,0 +1,6 @@
+day = float(input("Nhập độ dài cạnh đáy (cm): "))
+cao = float(input("Nhập chiều cao của tam giác (cm): "))
+# Tính diện tích
+dien_tich = 0.5 * day * cao
+# In kết quả (làm tròn 2 chữ số thập phân)
+print(f"Diện tích tam giác là: {dien_tich:.2f} cm²")
