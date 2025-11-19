@@ -1,0 +1,24 @@
+# BAI 8 - CHUONG 7
+# Nhập cân nặng (kg) và chiều cao (m)
+# Tính chỉ số BMI = cân nặng / (chiều cao * chiều cao)
+# In kết quả ra màn hình, làm tròn đến 2 chữ số thập phân
+
+# Nhập dữ liệu
+weight = float(input("Nhập cân nặng (kg): "))
+height = float(input("Nhập chiều cao (m): "))
+
+# Tính chỉ số BMI
+bmi = weight / (height ** 2)
+
+# In kết quả
+print(f"Chỉ số BMI của bạn là: {bmi:.2f}")
+
+# Đánh giá tình trạng cơ thể theo BMI (thêm phần mở rộng)
+if bmi < 18.5:
+    print("→ Bạn đang thiếu cân.")
+elif bmi < 24.9:
+    print("→ Bạn có cân nặng bình thường.")
+elif bmi < 29.9:
+    print("→ Bạn đang thừa cân.")
+else:
+    print("→ Bạn bị béo phì.")

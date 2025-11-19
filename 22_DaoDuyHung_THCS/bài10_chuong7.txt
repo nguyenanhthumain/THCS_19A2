@@ -1,0 +1,20 @@
+# BAI10 - CHUONG 7
+# nhập mức lương cơ bản và số ngày conng trong tháng từ bàn phím.
+# Tính lương tháng của nhân viên (lương ngày = mức lương cơ bản / 22 * số ngày công)
+# tiền thưởng là 10% lương tháng nếu số ngày công >= 22 ngày
+# tiền phạt là 5% lương tháng nếu số ngày công < 22 ngày
+# In ra lương tháng thực nhận (lương tháng + tiền thưởng - tiền phạt)
+# Nhập dữ liệu
+base_salary = float(input("Nhập mức lương cơ bản (VND): "))
+working_days = int(input("Nhập số ngày công trong tháng: "))
+# Tính toán
+sprint_salary = (base_salary / 22) * working_days
+bonus = 0
+penalty = 0
+if working_days >= 22:
+    bonus = 0.10 * sprint_salary
+else:
+    penalty = 0.05 * sprint_salary
+net_salary = sprint_salary + bonus - penalty
+# In kết quả
+print(f"Lương tháng thực nhận: {net_salary:.2f} VND")

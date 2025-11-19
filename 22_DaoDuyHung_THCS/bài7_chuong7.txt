@@ -1,0 +1,15 @@
+# BAI 7 - CHUONG 7
+# Nhập tên đăng nhập và mật khẩu từ bàn phím.
+# Kiểm tra quyền truy cập:
+# - Được truy cập nếu tên đăng nhập là "admin"
+# - Và mật khẩu KHÔNG phải là "password123"
+
+# Nhập dữ liệu
+username = input("Nhập tên đăng nhập: ")
+password = input("Nhập mật khẩu: ")
+
+# Kiểm tra điều kiện
+if username == "admin" and password != "password123":
+    print("Đăng nhập thành công! Chào mừng Admin.")
+else:
+    print("Đăng nhập thất bại! Sai tên đăng nhập hoặc mật khẩu.")

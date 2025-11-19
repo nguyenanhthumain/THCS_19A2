@@ -1,0 +1,17 @@
+# BAI 1 - CHUONG 7
+# Nhập giá sản phẩm và số lượng mua từ bàn phím.
+# Tính tổng chi phí và thuế VAT (10%), làm tròn đến 2 chữ số thập phân.
+
+# Nhập dữ liệu
+price = float(input("Nhập giá sản phẩm (VND): "))
+quantity = int(input("Nhập số lượng mua: "))
+
+# Tính toán
+subtotal = price * quantity
+vat = subtotal * 0.10  # Thuế VAT 10%
+total = subtotal + vat
+
+# In kết quả
+print(f"Tổng trước thuế: {subtotal:.2f} VND")
+print(f"Thuế VAT (10%): {vat:.2f} VND")
+print(f"Tổng tiền phải trả: {total:.2f} VND")
