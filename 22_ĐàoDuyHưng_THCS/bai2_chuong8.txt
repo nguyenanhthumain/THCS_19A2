@@ -1,0 +1,9 @@
+a = int(input("Nhập số thứ nhất: "))
+b = int(input("Nhập số thứ hai: "))
+
+x, y = a, b
+
+while y != 0:
+    x, y = y, x % y
+
+print("Ước chung lớn nhất của", a, "và", b, "là:", x)

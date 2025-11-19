@@ -1,0 +1,19 @@
+import math
+
+tu = int(input("Nhập tử số: "))
+mau = int(input("Nhập mẫu số: "))
+
+if mau == 0:
+    print("Mẫu số không được bằng 0!")
+else:
+    ucln = math.gcd(tu, mau)
+
+    tu_gon = tu // ucln
+    mau_gon = mau // ucln
+
+    # Đảm bảo mẫu số dương
+    if mau_gon < 0:
+        tu_gon = -tu_gon
+        mau_gon = -mau_gon
+
+    print("Phân số sau khi rút gọn:", tu_gon, "/", mau_gon)
