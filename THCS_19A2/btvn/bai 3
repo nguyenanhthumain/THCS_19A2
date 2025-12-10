@@ -1,0 +1,16 @@
+def kiem_tra_so_amstrong(n):
+    tong = 0
+    temp = n
+    while temp > 0:
+        chu_so = temp % 10
+        tong += chu_so ** 3
+        temp //= 10
+    return tong == n
+
+so = int(input("Nhap so n: "))
+
+# phải gọi hàm kiểm tra
+if kiem_tra_so_amstrong(so):
+    print(so, "la so Armstrong")
+else:
+    print(so, "khong phai so Armstrong")

@@ -1,0 +1,14 @@
+def kiem_tra_so_doi_xung(n):
+    dao = 0
+    temp = n
+    while temp > 0:
+        cs = temp % 10
+        dao = dao * 10 + cs
+        temp //= 10
+    return dao == n
+so = int(input("Nhap so n: "))
+
+if kiem_tra_so_doi_xung(so):
+    print(so, "la so doi xung")
+else:
+    print(so, "khong phai so doi xung")
