@@ -13,5 +13,5 @@ print(lsnt)
 print("Các số nguyên tố từ 100 đến 500:")
 for y in range(100,501) :
     if la_so_nguyen_to(y) : 
-        print(y+y)
+        print(y)
 
