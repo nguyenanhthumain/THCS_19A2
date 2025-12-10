@@ -1,0 +1,21 @@
+def tim_so_le_lon_nhat(a, b, c):
+    so_le = []
+
+    if a % 2 != 0:
+        so_le.append(a)
+    if b % 2 != 0:
+        so_le.append(b)
+    if c % 2 != 0:
+        so_le.append(c)
+
+    if len(so_le) == 0:
+        return -1  # Không có số lẻ nào
+    else:
+        return max(so_le)
+
+# Nhập dữ liệu
+a = int(input("Nhập a: "))
+b = int(input("Nhập b: "))
+c = int(input("Nhập c: "))
+
+print("Số lẻ lớn nhất là:", tim_so_le_lon_nhat(a, b, c))
