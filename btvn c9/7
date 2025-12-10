@@ -1,0 +1,7 @@
+def tinh_tong_so_hoan_hao(a,b):
+    tong = 0
+    for i in range(a, b +1):
+        if la_so_hoan_hao(i):
+            tong += i
+    return tinh_tong_so_hoan_hao
+                   
