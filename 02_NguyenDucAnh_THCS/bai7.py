@@ -1,19 +1,25 @@
-def la_so_hoan_hao(n):
+def tinh_tong_so_hoan_hao(a, b):
     tong = 0
+    i = a
 
-    # Tính tổng các ước số dương nhỏ hơn n
-    for i in range(1, n):
-        if n % i == 0:
+    while i <= b:
+        tong_uoc = 0
+        j = 1
+
+        while j < i:
+            if i % j == 0:
+                tong_uoc += j
+            j += 1
+
+        if tong_uoc == i and i != 0:
             tong += i
 
-    return tong == n
+        i += 1
 
-def tong_so_hoan_hao(a, b):
-    tong_ket_qua = 0
+    return tong
 
-    for x in range(a, b + 1):
-        if la_so_hoan_hao(x):
-            tong_ket_qua += x
+a = int(input("Nhập a: "))
+b = int(input("Nhập b: "))
 
-    return tong_ket_qua
-print(tong_so_hoan_hao(1,50))
+ket_qua = tinh_tong_so_hoan_hao(a, b)
+print("Tổng các số hoàn hảo trong khoảng là:", ket_qua)

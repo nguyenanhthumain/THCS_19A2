@@ -1,12 +1,24 @@
-def giai_phuong_trinh_bac_nhat(a,b):
-    if a==0:
-        if b==0:
-            return"Phương trình có vô số nghiệm"
-        else:
-            return"Phương trình vô nghiệm"
+s = input("Nhập chuỗi: ")
+
+# Nhập n
+n = int(input("Nhập n: "))
+
+tu_hien_tai = ""
+do_dai = 0
+
+print("Các từ có độ dài lớn hơn", n, "là:")
+
+for ch in s:
+    if ch != ' ':
+        tu_hien_tai += ch
+        do_dai += 1
     else:
-        x=-b/a
-        return f"Nghiệm của phương trình là :",{x}
-a = float(input("Nhập số a:"))
-b = float(input("Nhập số b:"))
-print(giai_phuong_trinh_bac_nhat(a,b))
+        
+        if do_dai > n:
+            print(tu_hien_tai)
+
+        tu_hien_tai = ""
+        do_dai = 0
+
+if do_dai > n:
+    print(tu_hien_tai)

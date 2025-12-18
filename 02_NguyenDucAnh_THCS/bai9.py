@@ -1,10 +1,25 @@
-def tinh_tong_chu_so(n):
-    if n < 10:
-        return n
-    return n % 10 + tinh_tong_chu_so(n // 10)
-n = int(input("Nhập số nguyên dương n: "))
+n = int(input("Nhập kích thước ma trận vuông n: "))
 
-if n <= 0:
-    print("n phải là số nguyên dương!")
-else:
-    print("Tổng các chữ số của", n, "là:", tinh_tong_chu_so(n))
+a = []
+i = 0
+while i < n:
+    hang = []
+    j = 0
+    while j < n:
+        x = int(input("Nhập phần tử [" + str(i) + "][" + str(j) + "]: "))
+        hang.append(x)
+        j += 1
+    a.append(hang)
+    i += 1
+
+tong = 0
+i = 0
+while i < n:
+    j = 0
+    while j < n:
+        if i + j == n - 1:
+            tong += a[i][j]
+        j += 1
+    i += 1
+
+print("Tổng các phần tử trên đường chéo phụ là:", tong)

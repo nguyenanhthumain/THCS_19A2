@@ -1,10 +1,26 @@
-def kiem_tra_so_doi_xung(n):
-    chuoi = str(n)
-    return chuoi == chuoi[::-1]
-n = int(input("Nhập số nguyên dương: "))
-if kiem_tra_so_doi_xung(n):
-    print(n, "là số đối xứng.")
-else:
-    print(n, "không phải là số đối xứng.")
+n = int(input("Nhập số phần tử: "))
 
+a = []
+i = 0
+while i < n:
+    x = int(input("Nhập phần tử thứ " + str(i + 1) + ": "))
+    a.append(x)
+    i += 1
 
+print("Danh sách sau khi loại bỏ phần tử trùng:")
+
+i = 0
+while i < n:
+    x = a[i]
+
+    trung = False
+    j = 0
+    while j < i:
+        if a[j] == x:
+            trung = True
+            break
+        j += 1
+
+    if not trung:
+        print(x, end=" ")
+        i += 1

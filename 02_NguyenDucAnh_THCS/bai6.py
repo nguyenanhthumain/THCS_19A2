@@ -1,20 +1,22 @@
-def la_so_nguyen_to(n):
-    # Số nguyên tố phải lớn hơn 1
-    if n < 2:
-        return False
+n = int(input("Nhập số phần tử: "))
 
-    # Kiểm tra xem có ước số nào từ 2 đến căn bậc hai của n
-    for i in range(2, int(n**0.5) + 1):
-        if n % i == 0:
-            return False
+a = []
+i = 0
+while i < n:
+    x = int(input("Nhập phần tử thứ " + str(i + 1) + ": "))
+    a.append(x)
+    i += 1
 
-    return True
+tong_chan = 0
+tong_le = 0
 
+i = 0
+while i < n:
+    if a[i] % 2 == 0:
+        tong_chan += a[i]
+    else:
+        tong_le += a[i]
+    i += 1
 
-def in_so_nguyen_to_trong_khoang(a, b):
-    print(f"Cac so nguyen to tu {a} den {b} la:")
-
-    for x in range(a, b + 1):
-        if la_so_nguyen_to(x):
-            print(x, end=" ")
-print(la_so_nguyen_to(2))
+print("Tổng các số chẵn:", tong_chan)
+print("Tổng các số lẻ:", tong_le)
